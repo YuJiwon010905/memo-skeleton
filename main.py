@@ -17,5 +17,15 @@ menu_2=Menu(menu,tearoff=0) #하위메뉴 2
 menu_2.add_command(label="만든 이")
 menu.add_cascade(label="만든 이",menu=menu_2)
 
+
+text_area=Text(window) #텍스트 입력창
+
+#첫번째 행과 첫번째 열에 가중치를 둠
+window.grid_rowconfigure(0,weight=1)
+window.grid_columnconfigure(0,weight=1)
+
+#텍스트 입력창으로 가득 채운다
+text_area.grid(sticky=N+E+S+W)
+
 window.config(menu=menu) #메뉴를 창에 추가
 window.mainloop()
